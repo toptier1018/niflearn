@@ -101,4 +101,8 @@ npm run build
 **작성일**: 2025-11-10
 **버전**: 1.0.0
 
+<img width="1762" height="918" alt="image" src="https://github.com/user-attachments/assets/aa2e1f43-f996-4e28-ae2e-459092e8d6c3" />
+
+
+나만의 인프런 강의 사이트입니다
 
