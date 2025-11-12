@@ -9,3 +9,5 @@ export interface Roadmap {
   image: string;
   category: "frontend" | "backend" | "fullstack" | "mobile" | "all";
 }
+
+
